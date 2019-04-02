@@ -6,7 +6,7 @@ Some of the common lawyers in the court
 
 **Divorce lawyers** – Divorce lawyers are usually engaged in leading divorce and settlement related cases on a regular basis. It is evident that people would be in need of a professional lawyer, who has knowledge of the issue and to lead in the court in an effective way. Divorce lawyers are known for their experience in dealing with both mutually consent and mutual conformity cases from time to time.
 
-**Accident lawyers** – Accident lawyers are one of the common lawyers, who are known to lead cases related to pity crimes and accidents from time to time. As most of the people would be unhappy about car accidents and insurance claims, it is evident that people would prefer to hire a lawyer to argue the case in an effective way. It is a known fact that [Champaign Personal Injury Lawyer](https://www.patellawteam.com/personal-injury) would be available, which can be benefited to most of the people in fighting a case against a different individual or an insurance company from time to time.
+**Accident lawyers** – Accident lawyers are one of the common lawyers, who are known to lead cases related to pity crimes and accidents from time to time. As most of the people would be unhappy about car accidents and insurance claims, it is evident that people would prefer to hire a lawyer to argue the case in an effective way. It is a known fact that [Personal Injury Lawyer in Champaign, IL](https://www.patellawteam.com/personal-injury) would be available, which can be benefited to most of the people in fighting a case against a different individual or an insurance company from time to time.
 
 **Conclusion**
 
